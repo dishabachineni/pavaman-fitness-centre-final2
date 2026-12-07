@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Pavaman Fitness Centre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Header & Navigation -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo">
+                <img src="images/logo.jpeg" alt="Pavaman Fitness Centre Shield Logo" class="nav-logo-img">
+                PAVAMAN <span>FITNESS</span>
+            </a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="programs.html" class="nav-link">Programs &amp; Pricing</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <p class="hero-badge">Real Equipment &bull; Real Members</p>
+                <h1>Inside Pavaman Fitness Centre</h1>
+                <p>Click any photo below or use Previous / Next to browse our workout floor.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Gallery Section -->
+        <section class="section section-light">
+            <div class="container">
+                <!-- Featured Image Viewer -->
+                <div class="gallery-spotlight">
+                    <img src="images/gym-floor.jpeg" alt="Main Workout Floor &amp; Strength Machines at Pavaman Fitness Centre" id="featured-image" class="spotlight-img">
+                    <div class="spotlight-controls">
+                        <button type="button" class="btn btn-outline-dark" id="prev-photo">Previous</button>
+                        <div class="spotlight-meta">
+                            <p id="featured-caption" class="spotlight-caption">Main Workout Floor &amp; Strength Machines</p>
+                            <span id="photo-counter" class="photo-counter">Photo 1 of 6</span>
+                        </div>
+                        <button type="button" class="btn btn-primary" id="next-photo">Next</button>
+                    </div>
+                </div>
+
+                <!-- Thumbnail Grid -->
+                <div class="gallery-grid" id="gallery-thumbs">
+                    <article class="gallery-card">
+                        <img src="images/gym-floor.jpeg" alt="Main Workout Floor &amp; Strength Machines" class="gallery-thumb active-thumb">
+                        <p>Main Workout Floor</p>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="images/strength-machine.jpeg" alt="EVOST Plate-Loaded Strength Machine" class="gallery-thumb">
+                        <p>EVOST Strength Zone</p>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="images/cardio-treadmills.jpeg" alt="Fitking Treadmills &amp; Cardio Section" class="gallery-thumb">
+                        <p>Cardio Section</p>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="images/bench-press.jpeg" alt="Free Weights, Dumbbells &amp; Bench Press Area" class="gallery-thumb">
+                        <p>Free Weights &amp; Bench</p>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="images/preacher-curl.jpeg" alt="EVOST Bicep &amp; Arm Isolation Station" class="gallery-thumb">
+                        <p>Arm Training Station</p>
+                    </article>
+                    <article class="gallery-card
